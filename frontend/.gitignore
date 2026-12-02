@@ -1,0 +1,22 @@
+
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# React / Node
+node_modules/
+dist/
+
+# RAG generated data
+backend/chroma_db/
+backend/documents/
+
+# VS Code settings
+.vscode/

@@ -1,0 +1,12 @@
+
+body {
+    background-color: #f4f6f9;
+}
+
+.container {
+    max-width: 900px;
+}
+
+.card {
+    border-radius: 12px;
+}
